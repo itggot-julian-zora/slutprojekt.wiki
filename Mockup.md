@@ -1,3 +1,10 @@
 # Mockup för dator
+![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/IMG_0103.JPG)
+![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/IMG_0104.JPG)
+![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/IMG_0105.JPG)
+![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/IMG_0106.JPG)
+![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/IMG_0107.JPG)
+![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/IMG_0109.JPG)
 
 # Mockup för mobil
+![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/IMG_0110.JPG)
