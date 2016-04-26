@@ -1,5 +1,5 @@
 # Mockup för dator
-![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/Mockups/IMG_0103.JPG
+![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/Mockups/IMG_0103.JPG)
 ![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/Mockups/IMG_0104.JPG)
 ![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/Mockups/IMG_0105.JPG)
 ![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/Mockups/IMG_0106.JPG)
