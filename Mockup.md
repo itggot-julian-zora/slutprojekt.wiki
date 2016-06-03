@@ -1,3 +1,8 @@
+# Mockup för dator 2.0
+
+# Mockup för mobil 2.0
+
+
 # Mockup för dator
 ![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/Mockups/IMG_0103.JPG)
 ![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/Mockups/IMG_0104.JPG)
