@@ -1,5 +1,5 @@
 # Varför 2.0?
-Jo för att ju mer jag jobbade med hemsidan insåg jag att jag behöver lägga till några saker och behöver ta bort några saker för att göra det så smidigt och fint som möjligt. Jag la till history och att man kan kommentera den och ta bort den  för en bättre sida så folk vet vad dem gjort om dem vill hålla reda på det eller tycker det är intressant. Jag tog bort tiden för den kändes inte så essentiell och viktig att jag ska lägga min fokus på den.
+Jo för att ju mer jag jobbade med hemsidan insåg jag att jag behöver lägga till några saker och behöver ta bort några saker för att göra det så smidigt och fint som möjligt. Jag la till log in och register funktioner vilket är väldigt viktigt för nästan varje hemsida som finns så att användare kan hålla reda på vad dem gjort o så vidare och te.x. adda vänner vilket jag kan eventuellt lägga in i Workout Helper. Så därför så gjorde jag också en history funktion som gör att man kan kommentera sin workout och ta bort den. Detta gör Workout Helper till en bättre sida så folk vet vad dem gjort om dem vill hålla reda på det eller tycker det är intressant. Jag tog bort tiden för den kändes inte så essentiell och viktig att jag ska lägga min fokus på den.
 
 # Mockup för dator 2.0
 ![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/Mockups/IMG_0753.JPG)
