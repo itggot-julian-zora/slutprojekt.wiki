@@ -1,5 +1,5 @@
 # Varför 2.0?
-Jo för att ju mer jag jobbade med hemsidan insåg jag att jag behöver lägga till några saker och behöver ta bort några saker för att göra det så smidigt och fint som möjligt. Jag la till history och att man kan kommentera och ta bort den för en bättre sida så folk vet vad dem gjort om dem vill hålla reda på det eller tycker det är intressant. 
+Jo för att ju mer jag jobbade med hemsidan insåg jag att jag behöver lägga till några saker och behöver ta bort några saker för att göra det så smidigt och fint som möjligt. Jag la till history och att man kan kommentera den och ta bort den  för en bättre sida så folk vet vad dem gjort om dem vill hålla reda på det eller tycker det är intressant. Jag tog bort tiden för den kändes inte så essentiell och viktig att jag ska lägga min fokus på den.
 
 # Mockup för dator 2.0
 ![](https://raw.githubusercontent.com/itggot-julian-zora/slutprojekt/master/Mockups/IMG_0753.JPG)
